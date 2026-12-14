@@ -6,13 +6,7 @@ My professional interests are centered on software development, where I can appl
 
 # Artifact One CS360
 
-This is a final project for Mobile Architecture and Programming, 9 months ago. This is an android application for the purposes of inventory management. THe application included user authentication, inventory management, functionality for viewing and modifying product information including quantity, description, and product codes.
+This is a final project for Mobile Architecture and Programming, 9 months ago. This is an android application for the purposes of inventory management. The application included user authentication, inventory management, functionality for viewing and modifying product information including quantity, description, and product codes.
 
 My proposed enhancements for this artifact is to implement better input validation when user registers or modify the inventory. Role-based permissions for different user types. Improve error handling. Add automated texts for application functionality. And possibly a Separate application for database operations for easier use. Possibly from a website. These would help me reach better the professional standards for Software Design and Engineering, as well as Algorithms and Data structures. While Databases are used for it, it isn't necessarily the main focus of the application.
-
-# Artifact Two CS340
-
-This is the final project for Advanced Programming Concepts. Roughly two years ago, I helped modify a website. There is a rescue animal database that includes various information including location, age, breed, and more various different factors. 
-
-My proposed enhancements would be filtering and ranking algorithms, improve data retrieval, organization and  3 better User Interface (UI) interface. These improvements will help me reach the professional standards and demonstrate my knowledge with database manipulation, as well as algorithm improvement.
 
