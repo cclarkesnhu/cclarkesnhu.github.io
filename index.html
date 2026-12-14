@@ -4,377 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cameron Clarke | Computer Science ePortfolio</title>
-<meta name="claude:search" content="Draft ePortfolio for a computer science graduate. The home page is a professional self-assessment, followed by placeholders for a code review video, an Android inventory app artifact and three enhancement write-ups. Clean two-column reading layout with a side navigation, similar to a developer portfolio or personal site.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<style>
-:root{
-  box-sizing:border-box;<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Cameron Clarke | Computer Science ePortfolio</title>
-<meta name="claude:search" content="Draft ePortfolio for a computer science graduate. The home page is a professional self-assessment, followed by placeholders for a code review video, an Android inventory app artifact and three enhancement write-ups. Clean two-column reading layout with a side navigation, similar to a developer portfolio or personal site.">
+<meta name="claude:search" content="Draft ePortfolio for a computer science graduate. The home page is a professional self-assessment with links to course projects, followed by a code review video placeholder and a link to a second page describing an enhanced Android inventory app. Clean two-column reading layout with a side navigation, similar to a developer portfolio or personal site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 :root{
   box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px);
-  padding-bottom:env(safe-area-inset-bottom,0px);
-  --bg:#f2f4f7; --surface:#ffffff; --ink:#18202b; --muted:#5a6676; --rule:#d3d9e1;
-  --accent:#2447d0; --accent-ink:#ffffff; --todo:#ffe38a; --todo-ink:#4a3a00;
-  --head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
-  --body:"Newsreader",Georgia,"Times New Roman",serif;
-  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    color-scheme:dark;
-    --bg:#10151c; --surface:#171e27; --ink:#e7ebf1; --muted:#9aa6b6; --rule:#2b3542;
-    --accent:#8fa8ff; --accent-ink:#0c1220; --todo:#5b4a10; --todo-ink:#ffe9a6;
-  }
-}
-:root[data-theme="dark"]{
-  color-scheme:dark;
-  --bg:#10151c; --surface:#171e27; --ink:#e7ebf1; --muted:#9aa6b6; --rule:#2b3542;
-  --accent:#8fa8ff; --accent-ink:#0c1220; --todo:#5b4a10; --todo-ink:#ffe9a6;
-}
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem);scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.125rem;line-height:1.65}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:20}
-a{color:var(--accent);text-underline-offset:.18em}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
-
-/* navigation */
-.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--surface);border-bottom:1px solid var(--rule);
-  display:flex;gap:.25rem;align-items:center;overflow-x:auto;padding:.6rem 1rem}
-.nav .who{font-family:var(--head);font-weight:700;margin-right:.75rem;white-space:nowrap;color:var(--ink);text-decoration:none}
-.nav a.link{font-family:var(--head);font-size:.95rem;padding:.35rem .7rem;border-radius:999px;color:var(--muted);text-decoration:none;white-space:nowrap}
-.nav a.link:hover{color:var(--ink);background:var(--bg)}
-.nav a.link[aria-current="true"]{background:var(--accent);color:var(--accent-ink)}
-
-.wrap{max-width:62rem;margin:0 auto;padding:2rem 1.25rem 4rem}
-@media (min-width:900px){
-  body{display:grid;grid-template-columns:15rem 1fr}
-  .nav{position:sticky;top:0;height:100vh;height:100dvh;flex-direction:column;align-items:stretch;gap:.15rem;
-    border-bottom:0;border-right:1px solid var(--rule);padding:2rem 1rem;overflow:auto}
-  .nav .who{margin:0 0 1.25rem;font-size:1.25rem;line-height:1.2}
-  .nav a.link{border-radius:8px}
-  .wrap{padding:3rem 2.5rem 5rem;margin:0}
-}
-
-h1,h2,h3,h4{font-family:var(--head);line-height:1.15;margin:0}
-h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:700;letter-spacing:-.02em;max-width:18ch}
-h2{font-size:1.7rem;font-weight:700;margin-bottom:1rem}
-h3{font-size:1.05rem;font-weight:500;color:var(--muted)}
-.lede{font-size:1.3rem;max-width:40rem;margin:1.25rem 0 0}
-section{padding-top:3.5rem}
-hr{border:0;border-top:1px solid var(--rule);margin:3.5rem 0 0}
-
-/* topic rows: heading in the margin, text beside it */
-.topic{display:grid;gap:.5rem 2rem;padding:1.6rem 0;border-top:1px solid var(--rule)}
-.topic p{margin:0 0 .8rem;max-width:40rem}
-.topic .proof{font-family:var(--head);font-size:.95rem}
-@media (min-width:760px){.topic{grid-template-columns:11rem 1fr}}
-
-/* enhancement write-ups */
-.enh{padding:2rem 0;border-top:1px solid var(--rule)}
-.enh h3{font-size:1.45rem;font-weight:700;color:var(--ink);margin-bottom:.75rem}
-.enh h4{font-size:.95rem;font-weight:500;color:var(--muted);margin:1.6rem 0 .5rem}
-.enh p{margin:0 0 .8rem;max-width:40rem}
-.enh ul{margin:.25rem 0 .8rem;padding-left:1.2rem;max-width:40rem}
-.enh li{margin-bottom:.45rem}
-
-/* tables, code, disclosure */
-.tablewrap{overflow-x:auto;margin:.75rem 0 1rem;max-width:46rem}
-table{border-collapse:collapse;width:100%;font-size:1rem}
-th,td{text-align:left;padding:.6rem .8rem;border-bottom:1px solid var(--rule);vertical-align:top}
-th{font-family:var(--head);font-weight:500;color:var(--muted);font-size:.9rem}
-pre{overflow-x:auto;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:1rem;margin:.75rem 0;font-size:.9rem;line-height:1.5}
-code{font-family:var(--mono);font-size:.92em}
-details{margin:1rem 0;max-width:46rem}
-summary{cursor:pointer;font-family:var(--head);font-size:.95rem}
-
-mark.todo{background:var(--todo);color:var(--todo-ink);padding:.05em .3em;border-radius:3px}
-.note{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--accent);padding:.9rem 1.1rem;margin:1.75rem 0 0;max-width:40rem;font-size:1rem}
-.coming{border:1px dashed var(--rule);padding:1.25rem 1.4rem;background:var(--surface);max-width:40rem;margin-top:1rem}
-.coming p{margin:.25rem 0 0;color:var(--muted)}
-ul.plain{margin:.5rem 0 0;padding-left:1.2rem;max-width:40rem}
-footer{margin-top:4rem;color:var(--muted);font-size:.95rem}
-</style>
-</head>
-<body>
-
-<nav class="nav" aria-label="Main">
-  <a class="who" href="#self-assessment">Cameron Clarke</a>
-  <a class="link" href="#self-assessment" aria-current="true">Self-assessment</a>
-  <a class="link" href="#code-review">Code review</a>
-  <a class="link" href="#artifact">The artifact</a>
-  <a class="link" href="#enhancements">Enhancements</a>
-  <a class="link" href="#outcomes">Course outcomes</a>
-</nav>
-
-<main class="wrap">
-
-<section id="self-assessment" style="padding-top:0">
-  <h1>Building software that’s structured, efficient, and secure.</h1>
-  <p class="lede">I’m completing my B.S. in Computer Science at Southern New Hampshire University. I came to the field wanting to make video games and stayed for the range of things software can do. <mark class="todo">[Your goal: the role you’re seeking, in one sentence.]</mark></p>
-
-  <div class="note">This is a content preview. Highlighted text marks details only you can supply. Project links open your GitHub repositories.</div>
-
-  <h2 style="margin-top:3rem">Professional self-assessment</h2>
-
-  <div class="topic">
-    <h3>Growth and values</h3>
-    <div>
-      <p>My path began with an associate’s degree at Reynolds Community College, where I learned object-oriented programming in Java and low-level computer architecture, mostly through small individual projects. At SNHU I grew into working fluently in Python, C++, and web development, collaborating in Agile teams, and building data-driven applications with SQL and MongoDB.</p>
-      <p>Along the way I came to value three things: structuring code so others can work with it, choosing the right tool for the problem, and treating security as part of the design from the start.</p>
-    </div>
-  </div>
-
-  <div class="topic">
-    <h3>Collaborating in a team</h3>
-    <div>
-      <p>In GAM 305, I worked on a five-person team building a game in Unreal Engine 5. I was responsible for gameplay programming: developer, player, and enemy animations and effects, enemy AI, and player behaviors. We worked from a shared GitHub repository with a dedicated development branch, which taught me to keep commits small, merge often, and communicate before changing anything others relied on. <mark class="todo">[One sentence on a real challenge and how you resolved it.]</mark></p>
-      <p class="proof"><a href="https://github.com/Jbail75789/GAM305_TeamSonic_Project/tree/Development" target="_blank" rel="noopener">View the team project on GitHub</a></p>
-    </div>
-  </div>
-
-  <div class="topic">
-    <h3>Communicating with stakeholders</h3>
-    <div>
-      <p>In CS 250, I wrote user stories and sprint plans that turned a client’s needs into small, testable pieces of work. That forced me to ask what the stakeholder actually needs rather than what I assumed. <mark class="todo">[One specific example from CS 255 or CS 250: a requirements document, a presentation, or feedback you acted on.]</mark> The code review video in this portfolio is another example, where I explain my code and my plans to a non-expert audience.</p>
-      <p class="proof"><a href="https://github.com/cclarkesnhu/CS-250-13318-M01-" target="_blank" rel="noopener">CS 250 work</a> · <a href="https://github.com/cclarkesnhu/CS255" target="_blank" rel="noopener">CS 255 work</a></p>
-    </div>
-  </div>
-
-  <div class="topic">
-    <h3>Data structures and algorithms</h3>
-    <div>
-      <p>In CS 370, I developed an AI agent that learned to navigate a maze and find the fastest path to a treasure using reinforcement learning, including A2C and deep Q-learning. Comparing approaches showed me that algorithm choice changes both behavior and cost. <mark class="todo">[One concrete result.]</mark> That mindset led me to add a trie for autocomplete and a min-heap for reorder priorities in my capstone.</p>
-      <p class="proof"><a href="https://github.com/cclarkesnhu/CS370" target="_blank" rel="noopener">View the CS 370 project</a></p>
-    </div>
-  </div>
-
-  <div class="topic">
-    <h3>Software engineering and databases</h3>
-    <div>
-      <p>In CS 340, I built a Dash dashboard for a rescue dog search application. It read from MongoDB through a CRUD module, with filters that turned rescue categories into database queries, plus a data table, a breed chart, and a map.</p>
-      <p>In CS 465, I built a full-stack MEAN application and refactored static pages into template-driven components backed by a REST API, so content could change without code edits. Together they taught me to design around how users and data move through a system.</p>
-      <p class="proof"><a href="https://github.com/cclarkesnhu/CS-340" target="_blank" rel="noopener">CS 340 dashboard</a> · <a href="https://github.com/cclarkesnhu/CS465/tree/module7" target="_blank" rel="noopener">CS 465 full-stack app</a></p>
-    </div>
-  </div>
-
-  <div class="topic">
-    <h3>Security</h3>
-    <div>
-      <p>In CS 465, users authenticated and received a JSON Web Token that the API verified before allowing any request that changed data. That taught me to protect endpoints on the server rather than trust the interface. I carried it into my capstone by replacing plaintext passwords with hashed ones and adding a first-run admin setup, and I’ve learned to keep secrets such as database credentials out of source code.</p>
-    </div>
-  </div>
-
-  <div class="topic">
-    <h3>How my artifact fits</h3>
-    <div>
-      <p>To show this growth, I enhanced an Android inventory application I built in CS 360 (Mobile Architecture and Programming). The original let users log in, register, view inventory, and adjust stock. I chose it because one project could demonstrate all three required categories.</p>
-      <ul class="plain">
-        <li><strong>Software design and engineering:</strong> a layered architecture with repositories, background threading, and ViewModels.</li>
-        <li><strong>Algorithms and data structures:</strong> a trie for product autocomplete and a min-heap reorder list.</li>
-        <li><strong>Databases:</strong> hashed passwords, a first-run admin setup, and a movement history log.</li>
-      </ul>
-      <p style="margin-top:.8rem">Together, they show how I work: structure it well, make it efficient, and protect the data it depends on. <mark class="todo">[Edit this list to match what you actually built.]</mark></p>
-    </div>
-  </div>
-</section>
-
-<hr>
-
-<section id="code-review">
-  <h2>Code review</h2>
-  <div class="coming">
-    <strong>Video goes here.</strong>
-    <p>Embed your walkthrough, then summarize its three parts: existing functionality, code analysis, and planned enhancements.</p>
-  </div>
-</section>
-
-<section id="artifact">
-  <h2>The artifact</h2>
-
-  <div class="topic">
-    <h3>What it is</h3>
-    <div>
-      <p>The artifact is the <strong>Inventory Application</strong>, an inventory-management app I built in Java for Android in CS 360 (Mobile Architecture and Programming) <mark class="todo">[month/term, year]</mark>. It uses SQLite for local storage and lets a user log in, view and search products, adjust stock levels, and receive low-inventory notifications.</p>
-      <p class="proof"><mark class="todo">[Link to the original code]</mark> · <mark class="todo">[Link to the enhanced code]</mark></p>
-    </div>
-  </div>
-
-  <div class="topic">
-    <h3>Why I chose it</h3>
-    <div>
-      <p>I chose this artifact because it is a complete, working application that touches every layer of a real product: the user interface, business logic, and data storage. That made it a good base for showing growth, since each category of enhancement could be applied to the same codebase and the improvements build on one another.</p>
-    </div>
-  </div>
-
-  <div class="topic">
-    <h3>Where it started</h3>
-    <div>
-      <p>In its original form it worked, but it had real weaknesses:</p>
-      <ul class="plain">
-        <li>Every screen created its own database helper and ran queries on the UI thread.</li>
-        <li>Passwords were stored in plaintext, and default accounts with known passwords were hardcoded in the source.</li>
-        <li>Quantity changes weren’t tracked, and the schema had few constraints.</li>
-        <li>Low-stock alerts fired every time the inventory screen loaded.</li>
-        <li>Users had to type an exact product ID, and the list could not be searched or sorted.</li>
-        <li>It lacked everyday conveniences, such as adding a product from within the app.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="topic">
-    <h3>At a glance</h3>
-    <div>
-      <div class="tablewrap">
-        <table>
-          <thead>
-            <tr><th>Category</th><th>What I improved</th><th>Highlights</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Software design and engineering</td><td>Layered architecture, background threading, session handling, notification redesign</td><td>MVVM, repositories, executors, <code>LiveData</code>, auth guard with timeout</td></tr>
-            <tr><td>Algorithms and data structures</td><td>Name search, reorder ranking, sorting</td><td>Trie search, bounded heap, <code>HashMap</code>, composed comparators</td></tr>
-            <tr><td>Databases</td><td>Credential security, audit trail, integrity</td><td>PBKDF2 with salts, foreign keys, constraints, transactions</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p><mark class="todo">[Screenshots: the app icon and main menu, the inventory list with a search, and a short walkthrough GIF.]</mark></p>
-    </div>
-  </div>
-</section>
-
-<section id="enhancements">
-  <h2>Enhancements</h2>
-
-  <article class="enh" id="design">
-    <h3>Software design and engineering</h3>
-    <p>I restructured the app into layers: <strong>Activity → ViewModel → Repository → database</strong>. Activities now only display state and forward user actions, ViewModels hold screen logic and state, and repositories return domain objects, so SQL and column positions are known in exactly one place.</p>
-
-    <h4>What changed</h4>
-    <ul>
-      <li><strong>Layered architecture (MVVM).</strong> Dependencies are passed in through constructors, and a single <code>ViewModelFactory</code> wires the layers together.</li>
-      <li><strong>Background threading.</strong> All database work, including the deliberately slow password hash at login, runs on a single background executor and returns to the UI thread through callbacks. A single thread also serializes writes, which suits SQLite. The database helper became a shared singleton instead of one instance per screen.</li>
-      <li><strong>State that survives rotation, and one-shot events.</strong> ViewModels with <code>LiveData</code> keep screen state across configuration changes, and a small <code>Event</code> wrapper stops toasts and navigation from replaying after a rotation.</li>
-      <li><strong>A redesigned notification system.</strong> The alert rule lives in a small policy class and fires only when a stock reduction leaves an item low. The notification channel is created once at startup, and the permission is requested once.</li>
-      <li><strong>Session handling.</strong> A session manager with a 15-minute inactivity timeout, a shared base class that guards every protected screen, and a logout that clears the back stack so Back can’t return to protected screens.</li>
-      <li><strong>Cleanup.</strong> User-facing messages moved to string resources, models were encapsulated with getters, and input validation was centralized in one class.</li>
-    </ul>
-
-    <details>
-      <summary>Before and after: a screen talking to the database</summary>
-<pre><code>// Before: the Activity queries the database directly, on the UI thread,
-// and reads data by column position.
-Cursor cursor = db.getProductById(id);
-if (cursor.moveToFirst()) {
-    selectedName = cursor.getString(1);
-    selectedQuantity = cursor.getInt(3);
-}
-cursor.close();</code></pre>
-<pre><code>// After: the Activity forwards the action. The ViewModel and repository
-// handle the lookup on a background thread and return a Product.
-viewModel.checkProduct(editProductId.getText().toString());</code></pre>
-    </details>
-
-    <h4>Skills shown</h4>
-    <p>Separation of concerns, concurrency, working with the Android lifecycle, and designing code so that rules live in small, focused classes.</p>
-
-    <h4>What I learned</h4>
-    <p>It took some effort to stop treating the Activity as the place where everything happens and to start moving logic out of it. The harder part was deciding which layer should own each rule. I also learned what the industry standard for application architecture looks like by working through the Android developer documentation.</p>
-  </article>
-
-  <article class="enh" id="algorithms">
-    <h3>Algorithms and data structures</h3>
-    <p>The original app could only look up a product by its exact ID and showed every product in ID order. I added features where the choice of data structure matters, and I evaluated each against the simpler alternative.</p>
-
-    <h4>What changed</h4>
-    <ul>
-      <li><strong>Name search with a trie.</strong> I wrote a trie that indexes each word of every product name, so typing <code>gl</code> finds Glenfiddich, Glenlivet, and Glenmorangie, and <code>johnnie bl</code> finds Johnnie Walker Blue Label. Each node stores the products whose words pass through that prefix, so a lookup walks the typed characters and reads the answer. The trie is built once on the background thread and is immutable afterward, so it can safely be read from the search filter’s thread. It powers autocomplete on the Goods Movement screen and live filtering on the inventory list.</li>
-      <li><strong><code>HashMap</code> for ID lookups.</strong> The trie stores lightweight <code>(id, name)</code> entries, so each hit is resolved to the full product in O(1).</li>
-      <li><strong>Reorder Priority with a bounded heap.</strong> To show the 10 lowest-stock items, I keep a heap of size <em>k</em> whose head is the <em>least</em> urgent item kept so far. A new product only gets in if it is more urgent than the head, which is then evicted. Ties are broken by name, then ID, so results are deterministic.</li>
-      <li><strong>Sorting with composed comparators.</strong> The inventory list sorts by name, vendor, or product code in either direction, using comparators with tie-breakers.</li>
-    </ul>
-
-    <h4>Skills shown</h4>
-    <p>Choosing a data structure for a reason, writing one from scratch, analyzing time and space complexity, and weighing a clever approach against a simpler one.</p>
-
-    <h4>What I learned</h4>
-    <p><mark class="todo">[In your own words. For example: how much of the design effort went into deciding what the trie should store (words rather than whole names, and lightweight entries rather than full products) and not into the trie code itself.]</mark></p>
-  </article>
-
-  <article class="enh" id="databases">
-    <h3>Databases</h3>
-
-    <h4>What changed</h4>
-    <ul>
-      <li><strong>Secured credentials.</strong> I replaced plaintext storage with a random per-user salt and PBKDF2 (HMAC-SHA256, 120,000 iterations). The salt defeats precomputed lookup tables, and the deliberately slow hash makes brute-force guessing expensive. Logins are verified with a constant-time comparison to prevent timing attacks.</li>
-      <li><strong>Removed hardcoded default accounts.</strong> A first-run setup flow now has the person create the admin account, so no credentials exist in the source code or the compiled app. I also disabled backup of app data to close another exposure path.</li>
-      <li><strong>Added an audit trail.</strong> A new <code>inventory_movements</code> table records who changed which product, the old and new quantities, the change amount, and the time. It uses foreign keys, indexes on the columns used for lookups, and <code>ON DELETE SET NULL</code>, so history survives if a user is removed. A Movement History screen displays it with a multi-table join.</li>
-      <li><strong>Enforced integrity.</strong> I added <code>NOT NULL</code> and <code>CHECK</code> constraints (quantity can never go below zero) and made usernames case-insensitive. Each stock change and its audit record are written in a single transaction, so either both are saved or neither is. Adding a new product follows the same rule, and seeding the demo catalog is all-or-nothing.</li>
-    </ul>
-
-    <h4>Skills shown</h4>
-    <p>Schema design, relational integrity, secure data handling, and writing database code that stays correct when something fails partway through.</p>
-
-    <h4>What I learned</h4>
-    <p><mark class="todo">[In your own words. For example: that SQLite leaves foreign keys off by default, how database versioning works in Android, and how to track the logged-in user so each audit entry records who made the change.]</mark></p>
-  </article>
-</section>
-
-<section id="outcomes">
-  <h2>Course outcomes</h2>
-
-  <p class="note" style="margin-top:0"><mark class="todo">[Replace the outcome names below with the wording from your Module One plan, and adjust the statuses to match what you decided with your instructor.]</mark></p>
-
-  <div class="tablewrap">
-    <table>
-      <thead>
-        <tr><th>Outcome</th><th>Status</th><th>Where it shows</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>1. Collaborative environments</td><td><mark class="todo">[Partly?]</mark></td><td>Shown in the self-assessment through the team project in GAM 305; not the focus of this artifact.</td></tr>
-        <tr><td>2. Professional communication</td><td><mark class="todo">[Met?]</mark></td><td>This ePortfolio, the code review video, and the enhancement write-ups.</td></tr>
-        <tr><td>3. Algorithmic solutions and design trade-offs</td><td>Met</td><td>The trie, heap, <code>HashMap</code>, and comparators, each chosen against a simpler option; a layered architecture that trades extra files for testability and a responsive UI; a deliberately slow password hash.</td></tr>
-        <tr><td>4. Well-founded techniques, skills, and tools</td><td>Met</td><td>Android Architecture Components, executors, PBKDF2, SQLite constraints and transactions, and the Database Inspector for verifying results.</td></tr>
-        <tr><td>5. Security mindset</td><td>Met</td><td>Salted slow hashing, no hardcoded credentials, backup disabled, a session timeout with guarded screens, and database constraints.</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <h3 style="margin-top:2rem">Updates to my plan</h3>
-  <ul class="plain">
-    <li><strong>One project instead of two.</strong> I originally planned to enhance two artifacts. I instead enhanced a single project across all three categories, which let each enhancement build on the others.</li>
-    <li><strong>Not completed, and treated as future work:</strong> a data-preserving database migration (the upgrade path still drops and rebuilds the tables), unit tests for the validation, alert, and session-timeout logic, and a performance benchmark of the search and heap code on a large generated catalog.</li>
-  </ul>
-</section>
-
-<footer>Cameron Clarke · Computer Science ePortfolio · Southern New Hampshire University</footer>
-</main>
-
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.nav a.link'));
-  function mark(id){links.forEach(function(a){a.setAttribute('aria-current',a.getAttribute('href')==='#'+id?'true':'false')})}
-  var secs=[].slice.call(document.querySelectorAll('main section'));
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)mark(e.target.id)})},{rootMargin:'-20% 0px -70% 0px'});
-    secs.forEach(function(s){io.observe(s)});
-  }
-})();
-</script>
-</body>
-</html>
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
   --bg:#f2f4f7; --surface:#ffffff; --ink:#18202b; --muted:#5a6676; --rule:#d3d9e1;
@@ -439,27 +75,25 @@ mark.todo{background:var(--todo);color:var(--todo-ink);padding:.05em .3em;border
 .coming{border:1px dashed var(--rule);padding:1.25rem 1.4rem;background:var(--surface);max-width:40rem;margin-top:1rem}
 .coming p{margin:.25rem 0 0;color:var(--muted)}
 ul.plain{margin:.5rem 0 0;padding-left:1.2rem;max-width:40rem}
+.video{position:relative;max-width:42rem;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--rule)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 footer{margin-top:4rem;color:var(--muted);font-size:.95rem}
 </style>
 </head>
 <body>
 
 <nav class="nav" aria-label="Main">
-  <a class="who" href="#self-assessment">Cameron Clarke</a>
-  <a class="link" href="#self-assessment" aria-current="true">Self-assessment</a>
-  <a class="link" href="#code-review">Code review</a>
-  <a class="link" href="#artifact">The artifact</a>
-  <a class="link" href="#enhancements">Enhancements</a>
-  <a class="link" href="#outcomes">Course outcomes</a>
+  <a class="who" href="index.html">Cameron Clarke</a>
+  <a class="link" href="index.html#self-assessment" aria-current="true">Self-assessment</a>
+  <a class="link" href="index.html#code-review">Code review</a>
+  <a class="link" href="artifact.html">The artifact (OmniBin)</a>
 </nav>
 
 <main class="wrap">
 
 <section id="self-assessment" style="padding-top:0">
   <h1>Building software that’s structured, efficient, and secure.</h1>
-  <p class="lede">I’m completing my B.S. in Computer Science at Southern New Hampshire University. I came to the field wanting to make video games and stayed for the range of things software can do. <mark class="todo">[Your goal: the role you’re seeking, in one sentence.]</mark></p>
-
-  <div class="note">This is a content preview. Highlighted text marks details only you can supply. Project links open your GitHub repositories.</div>
+  <p class="lede">I’m completing my B.S. in Computer Science at Southern New Hampshire University. I came to the field wanting to make video games and stayed for the range of things software can do. My goal is to become a software application developer.</p>
 
   <h2 style="margin-top:3rem">Professional self-assessment</h2>
 
@@ -474,7 +108,7 @@ footer{margin-top:4rem;color:var(--muted);font-size:.95rem}
   <div class="topic">
     <h3>Collaborating in a team</h3>
     <div>
-      <p>In GAM 305, I worked on a five-person team building a game in Unreal Engine 5. I was responsible for gameplay programming: developer, player, and enemy animations and effects, enemy AI, and player behaviors. We worked from a shared GitHub repository with a dedicated development branch, which taught me to keep commits small, merge often, and communicate before changing anything others relied on. <mark class="todo">[One sentence on a real challenge and how you resolved it.]</mark></p>
+      <p>In GAM 305, I worked on a five-person team building a game in Unreal Engine 5. I was responsible for gameplay programming: developer, player, and enemy animations and effects, enemy AI, and player behaviors. We worked from a shared GitHub repository with a dedicated development branch, which taught me to keep commits small, merge often, and communicate before changing anything others relied on.</p>
       <p class="proof"><a href="https://github.com/Jbail75789/GAM305_TeamSonic_Project/tree/Development" target="_blank" rel="noopener">View the team project on GitHub</a></p>
     </div>
   </div>
@@ -482,7 +116,7 @@ footer{margin-top:4rem;color:var(--muted);font-size:.95rem}
   <div class="topic">
     <h3>Communicating with stakeholders</h3>
     <div>
-      <p>In CS 250, I wrote user stories and sprint plans that turned a client’s needs into small, testable pieces of work. That forced me to ask what the stakeholder actually needs rather than what I assumed. <mark class="todo">[One specific example from CS 255 or CS 250: a requirements document, a presentation, or feedback you acted on.]</mark> The code review video in this portfolio is another example, where I explain my code and my plans to a non-expert audience.</p>
+      <p>In CS 250, I wrote user stories and sprint plans that turned a client’s needs into small, testable pieces of work. That forced me to ask what the stakeholder actually needs rather than what I assumed. The code review video in this portfolio is another example, where I explain my code and my plans to a non-expert audience.</p>
       <p class="proof"><a href="https://github.com/cclarkesnhu/CS-250-13318-M01-" target="_blank" rel="noopener">CS 250 work</a> · <a href="https://github.com/cclarkesnhu/CS255" target="_blank" rel="noopener">CS 255 work</a></p>
     </div>
   </div>
@@ -490,7 +124,7 @@ footer{margin-top:4rem;color:var(--muted);font-size:.95rem}
   <div class="topic">
     <h3>Data structures and algorithms</h3>
     <div>
-      <p>In CS 370, I developed an AI agent that learned to navigate a maze and find the fastest path to a treasure using reinforcement learning, including A2C and deep Q-learning. Comparing approaches showed me that algorithm choice changes both behavior and cost. <mark class="todo">[One concrete result.]</mark> That mindset led me to add a trie for autocomplete and a min-heap for reorder priorities in my capstone.</p>
+      <p>In CS 370, I developed an AI agent that learned to navigate a maze and find the fastest path to a treasure using reinforcement learning, including A2C and deep Q-learning. Comparing approaches showed me that algorithm choice changes both behavior and cost. That mindset led me to add a trie for autocomplete and a min-heap for reorder priorities in my capstone.</p>
       <p class="proof"><a href="https://github.com/cclarkesnhu/CS370" target="_blank" rel="noopener">View the CS 370 project</a></p>
     </div>
   </div>
@@ -520,7 +154,7 @@ footer{margin-top:4rem;color:var(--muted);font-size:.95rem}
         <li><strong>Algorithms and data structures:</strong> a trie for product autocomplete and a min-heap reorder list.</li>
         <li><strong>Databases:</strong> hashed passwords, a first-run admin setup, and a movement history log.</li>
       </ul>
-      <p style="margin-top:.8rem">Together, they show how I work: structure it well, make it efficient, and protect the data it depends on. <mark class="todo">[Edit this list to match what you actually built.]</mark></p>
+      <p style="margin-top:.8rem">Together, they show how I work: structure it well, make it efficient, and protect the data it depends on.</p>
     </div>
   </div>
 </section>
@@ -529,34 +163,23 @@ footer{margin-top:4rem;color:var(--muted);font-size:.95rem}
 
 <section id="code-review">
   <h2>Code review</h2>
-  <div class="coming">
-    <strong>Video goes here.</strong>
-    <p>Embed your walkthrough, then summarize its three parts: existing functionality, code analysis, and planned enhancements.</p>
+  <div class="video">
+    <iframe src="https://www.youtube.com/embed/XNHe-jwGivQ" title="Code review video: OmniBin inventory app" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
   </div>
+  <p class="proof"><a href="https://www.youtube.com/watch?v=XNHe-jwGivQ" target="_blank" rel="noopener">Watch the code review on YouTube</a></p>
+  <p style="max-width:40rem">In this walkthrough I review my CS 360 inventory app before changing it, and explain what I planned to improve and why.</p>
+  <ul class="plain">
+    <li><strong>Existing functionality:</strong> how login, registration, inventory viewing, stock adjustment, and low-inventory alerts worked.</li>
+    <li><strong>Code analysis:</strong> database work on the UI thread, plaintext passwords and hardcoded accounts, no record of quantity changes, and no way to search products by name.</li>
+    <li><strong>Planned enhancements:</strong> a layered architecture, trie search and a reorder list, and secure credentials with an audit trail.</li>
+  </ul>
+  
 </section>
 
 <section id="artifact">
   <h2>The artifact</h2>
-  <div class="coming">
-    <strong>Original and enhanced versions.</strong>
-    <p>Describe the CS 360 inventory app, link the original code and the enhanced code side by side, and add screenshots of the login, inventory list, and movement history screens.</p>
-  </div>
-</section>
-
-<section id="enhancements">
-  <h2>Enhancements</h2>
-  <div class="coming">
-    <strong>Three narratives.</strong>
-    <p>Software design and engineering, algorithms and data structures, and databases. Each covers what the artifact is, why it’s included, and what you learned.</p>
-  </div>
-</section>
-
-<section id="outcomes">
-  <h2>Course outcomes</h2>
-  <div class="coming">
-    <strong>Outcome map.</strong>
-    <p>A short table showing which of the five course outcomes each enhancement meets, including any only partly met.</p>
-  </div>
+  <p style="max-width:40rem">OmniBin is an Android inventory app I first built in CS 360 and enhanced in three areas: software design and engineering, algorithms and data structures, and databases. Each enhancement has its own narrative, with before-and-after code, what I learned, and the course outcomes it supports.</p>
+  <p><a href="artifact.html">Read the artifact and enhancement narratives</a></p>
 </section>
 
 <footer>Cameron Clarke · Computer Science ePortfolio · Southern New Hampshire University</footer>
